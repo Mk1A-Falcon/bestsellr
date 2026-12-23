@@ -9,8 +9,11 @@
 }
 .actual{
   background-color: red;
+  padding-left: 23px;
+  padding-right: 23px;
   font-family: "Roboto Condensed";
   border-radius: 23px;
+  font-weight: 700;
   border: 5px solid var(--border);
 }
 .book-preview-image{
@@ -39,4 +42,9 @@ h2{
   margin-top: 8px;
   object-fit: contain;
   object-position: center;
+}
+p{
+  margin-bottom: 0px;
+  line-height: 18px;
+  margin-top: 0px;
 }
