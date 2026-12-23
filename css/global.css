@@ -5,7 +5,7 @@
   margin: 10px 40px 10px 40px;
   background-color: red
 }
-.book-preview{
+.book-preview-image{
   max-height: 450px;
   max-width: 450px;
   object-fit: contain;
