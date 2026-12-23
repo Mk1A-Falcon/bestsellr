@@ -3,7 +3,10 @@
   grid-template-columns: 5fr 1fr;
   gap: 50px;
   margin: 10px 40px 10px 40px;
-  background-color: red
+}
+.actual{
+  background-color: red;
+  text: ""
 }
 .book-preview-image{
   max-height: 450px;
