@@ -1,5 +1,4 @@
 #main-body{
-  max-width: 900px;
   display: grid;
   grid-template-columns: 5fr 1fr;
   gap: 50px;
@@ -7,8 +6,8 @@
   background-color: red
 }
 .book-preview{
-  height: 300px;
-  width: 300px;
+  max-height: 450px;
+  max-width: 450px;
   object-fit: contain;
   object-position: center;
 }
