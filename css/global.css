@@ -1,10 +1,16 @@
-:root{
-  --border :#30363d;
+:root{    /* Color schema is directly fetched USING AI (all application was humanely made but the color schema themselves were found using AI (It was too good to ignore trust)*/
+  --page : #161221;
+  --card : #282039;
+  --border : #7963A5;
+  --accent: #C4AEF0;
+  --text: #F2EAFB;
 }
 body{
-  background: linear-gradient(darkslategray,cadetblue);
+  background-color : var(--page);
   background-repeat: no-repeat;
-  
+  background-position: center;
+  background-size: cover;
+  min-height: 100vh;
 }
 #main-body{
   display: grid;
