@@ -72,3 +72,13 @@ p{
 li{
   margin-bottom: 10px;
 }
+a{
+  color: var(--border)
+}
+button{
+  color:#7963A5;
+  background-color: #F2EAFB;
+  border: 1px solid var(--border);
+  padding: 20px 20px 20px 20px;
+  border-radius: 23px;
+}
