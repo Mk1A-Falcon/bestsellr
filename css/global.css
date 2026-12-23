@@ -33,3 +33,10 @@ h2{
 .gimme-some-space{
   margin-left: 130px;
 }
+.slack-emoji{
+  height: 20px;
+  width: 20px;
+  margin-top: 8px;
+  object-fit: contain;
+  object-position: center;
+}
