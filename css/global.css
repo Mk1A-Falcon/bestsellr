@@ -6,3 +6,9 @@
   margin: 10px 40px 10px 40px;
   background-color: red
 }
+.book-preview{
+  height: 300px;
+  width: 300px;
+  object-fit: contain;
+  object-position: center;
+}
