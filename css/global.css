@@ -11,7 +11,7 @@
   background-color: red;
   font-family: "Roboto Condensed";
   border-radius: 23px;
-  border: 1px solid 
+  border: 5px solid var(--border);
 }
 .book-preview-image{
   max-height: 450px;
@@ -24,7 +24,12 @@
 }
 h1{
   font-family: "Young Serif", serif;
+  margin-bottom: 5px;
 }
 h2{
   font-family: "Roboto Condensed", serif;
+  margin-top: 0px;
+}
+.gimme-some-space{
+  margin-left: 130px;
 }
