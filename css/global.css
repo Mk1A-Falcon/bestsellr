@@ -1,0 +1,8 @@
+#main-body{
+  max-width: 900px;
+  display: grid;
+  grid-template-columns: 5fr 1fr;
+  gap: 50px;
+  margin: 10px 40px 10px 40px;
+  background-color: red
+}
