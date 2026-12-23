@@ -1,6 +1,11 @@
 :root{
   --border :#30363d;
 }
+body{
+  background: linear-gradient(darkslategray,cadetblue);
+  background-repeat: no-repeat;
+  
+}
 #main-body{
   display: grid;
   grid-template-columns: 5fr 1fr;
