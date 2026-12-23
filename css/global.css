@@ -14,3 +14,12 @@
   object-fit: contain;
   object-position: center;
 }
+.bookheadings{
+  text-align: center;
+}
+h1{
+  font-family: "Young Serif", serif;
+}
+h2{
+  font-family: "Roboto Condensed", serif;
+}
