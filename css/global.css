@@ -10,6 +10,7 @@ body{
   background-repeat: no-repeat;
   background-position: center;
   background-size: cover;
+  color: var(--text);
   min-height: 100vh;
 }
 #main-body{
@@ -19,13 +20,18 @@ body{
   margin: 10px 40px 10px 40px;
 }
 .actual{
-  background-color: red;
+  background-color: var(--card) ;
   padding-left: 23px;
   padding-right: 23px;
   font-family: "Roboto Condensed";
   border-radius: 23px;
   font-weight: 700;
   border: 5px solid var(--border);
+}
+.book-preview{
+  background-color: var(--accent);
+  border: 3px solid var(--border);
+  color: var(--text);
 }
 .book-preview-image{
   max-height: 450px;
