@@ -1,4 +1,4 @@
-:root{    /* Color schema is directly fetched USING AI (all application was humanely made but the color schema themselves were found using AI (It was too good to ignore trust)*/
+:root{    /* Color schema is directly fetched USING AI (all application was humanely made but the color schema itself was found using AI (It was too good to ignore trust)*/
   --page : #161221;
   --card : #282039;
   --border : #7963A5;
@@ -11,7 +11,7 @@ body{
   background-position: center;
   background-size: cover;
   color: var(--text);
-  min-height: 100vh;
+  max-height: 100vh;
 }
 #main-body{
   display: grid;
@@ -32,11 +32,14 @@ body{
   background-color: var(--accent);
   border: 3px solid var(--border);
   color: var(--text);
+  border-radius: 23px;
+  padding: 15px 15px 15px 15px;
 }
 .book-preview-image{
   max-height: 450px;
   max-width: 450px;
   object-fit: contain;
+  border-radius: 23px;
   object-position: center;
 }
 .bookheadings{
@@ -62,6 +65,7 @@ h2{
 }
 p{
   margin-bottom: 0px;
-  line-height: 18px;
+  line-height: 24px;
   margin-top: 0px;
+  font-size: large;
 }
